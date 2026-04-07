@@ -12,7 +12,6 @@ const Project = () => {
 			<div className="w-full max-w-6xl flex flex-col lg:flex-row gap-16">
 				{/* LEFT SIDE */}
 				<div className="flex flex-col items-center justify-center lg:items-start gap-10 lg:w-75 ml-12">
-					
 					<h1 className="uppercase font-[Sansation] text-3xl md:text-4xl tracking-wide leading-tight text-center lg:text-left">
 						Projects <br /> I worked on
 					</h1>
@@ -28,14 +27,21 @@ const Project = () => {
 					<Card
 						image="/image.png"
 						headline="Playlist Transfer"
-						description="Project description goes here."
-						tags={["Next js", "python","Flask", "Youtube Api", "Spotify Api"]}
+						description="Built a web app that extracts YouTube playlist data and processes video titles using the YouTube Data API.
+Implemented backend logic with Flask to handle API integration, pagination, and data parsing."
+						tags={["Next js", "python", "Flask", "Youtube Api", "Spotify Api"]}
 					/>
 					<Card
 						image="/sample.png"
 						headline="My Image Dashboard"
-						description="Project description goes here."
-						tags={["React js", "node js", "MongoDB", "Express js", "Gemini API"]}
+						description="Built an image managemant reponsive dashboard using MERN Stack and used JWT token for authentication. Used gemini api to add tags and develop filter and search functionality"
+						tags={[
+							"React js",
+							"node js",
+							"MongoDB",
+							"Express js",
+							"Gemini API",
+						]}
 					/>
 					<Card
 						image="/sample.png"

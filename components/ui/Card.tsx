@@ -82,7 +82,7 @@ export default function Card({
 						<h3 className="font-[Sansation] text-white text-[18px] leading-snug">
 							{headline}
 						</h3>
-						<p className="font-[Gilroy] line-clamp-2 text-sm text-[#FDD6DD] mt-1 tracking-widest">
+						<p className="font-[Gilroy] line-clamp-2 text-[12px] text-[#FDD6DD] mt-1 tracking-widest">
 							{description}
 						</p>
 					</div>
