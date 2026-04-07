@@ -33,15 +33,15 @@ const Project = () => {
 					/>
 					<Card
 						image="/sample.png"
-						headline="Project Title"
+						headline="My Image Dashboard"
 						description="Project description goes here."
-						tags={["Tag 1", "Tag 2"]}
+						tags={["React js", "node js", "MongoDB", "Express js", "Gemini API"]}
 					/>
 					<Card
 						image="/sample.png"
-						headline="Project Title"
+						headline="Wine Quality Prediction"
 						description="Project description goes here."
-						tags={["Tag 1", "Tag 2"]}
+						tags={["Machine Learning", "AWS", "CI/CD"]}
 					/>
 				</div>
 			</div>
