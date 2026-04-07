@@ -1,24 +1,52 @@
-"use client"
+"use client";
 import Image from "next/image";
+import Card from "./ui/Card";
 import Toggle from "./ui/Toggle";
 import { useState } from "react";
 
 const Project = () => {
-  const [project, setProject] = useState(true)
-  return (
-    <div className="min-h-screen">
-      <div>
-        <h1 className="uppercase">Projects I worked on</h1>
-        <div>
-          <Toggle enabled={project} onChange = {setProject} />
-        </div>
-      </div>
-      
-      <div>
+	const [project, setProject] = useState("Develop");
 
-      </div>
-    </div>
-  )
-}
+	return (
+		<section className="min-h-screen flex justify-center px-6 py-20">
+			<div className="w-full max-w-6xl flex flex-col lg:flex-row gap-16">
+				{/* LEFT SIDE */}
+				<div className="flex flex-col items-center justify-center lg:items-start gap-10 lg:w-75 ml-12">
+					
+					<h1 className="uppercase font-[Sansation] text-3xl md:text-4xl tracking-wide leading-tight text-center lg:text-left">
+						Projects <br /> I worked on
+					</h1>
 
-export default Project
+					<Toggle enabled={project} onChange={setProject} />
+				</div>
+
+				{/* DIVIDER */}
+				<div className="hidden lg:block w-px bg-[#3D292D]" />
+
+				{/* RIGHT SIDE */}
+				<div className="w-[73%] flex flex-col gap-8 mt-10">
+					<Card
+						image="/image.png"
+						headline="Playlist Transfer"
+						description="Project description goes here."
+						tags={["Next js", "python","Flask", "Youtube Api", "Spotify Api"]}
+					/>
+					<Card
+						image="/sample.png"
+						headline="Project Title"
+						description="Project description goes here."
+						tags={["Tag 1", "Tag 2"]}
+					/>
+					<Card
+						image="/sample.png"
+						headline="Project Title"
+						description="Project description goes here."
+						tags={["Tag 1", "Tag 2"]}
+					/>
+				</div>
+			</div>
+		</section>
+	);
+};
+
+export default Project;
