@@ -32,7 +32,7 @@ Implemented backend logic with Flask to handle API integration, pagination, and 
 						tags={["Next js", "python", "Flask", "Youtube Api", "Spotify Api"]}
 					/>
 					<Card
-						image="/sample.png"
+						image="/dashboard.png"
 						headline="My Image Dashboard"
 						description="Built an image managemant reponsive dashboard using MERN Stack and used JWT token for authentication. Used gemini api to add tags and develop filter and search functionality"
 						tags={[
@@ -44,7 +44,7 @@ Implemented backend logic with Flask to handle API integration, pagination, and 
 						]}
 					/>
 					<Card
-						image="/sample.png"
+						image="/wineQuality.png"
 						headline="Wine Quality Prediction"
 						description="Project description goes here."
 						tags={["Machine Learning", "AWS", "CI/CD"]}
